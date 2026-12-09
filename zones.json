@@ -1,11 +1,5 @@
 [
   {
-    "id": -1,
-    "name": "[!] SUGGEST GAMES .gg/D4c9VFYWyU",
-    "cover": "{COVER_URL}/dc.png",
-    "url": "https://discord.gg/D4c9VFYWyU"
-  },
-  {
     "id": 0,
     "name": "Bowmasters",
     "cover": "{COVER_URL}/0.png",
@@ -7887,7 +7881,7 @@
     "id": 868,
     "name": "Geometry Dash",
     "cover": "{COVER_URL}/868.png",
-    "url": "{HTML_URL}/868-F6.html",
+    "url": "{HTML_URL}/geo.html",
     "author": "RobTop Games",
     "authorLink": "https://store.steampowered.com/app/322170/Geometry_Dash/",
     "special": [
